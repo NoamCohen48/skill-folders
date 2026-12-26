@@ -35,5 +35,18 @@
       "anthropic-skills:docs", "anthropic-skills:docx", "anthropic-skills:pdf",
       "anthropic-skills:pptx", "anthropic-skills:xlsx", "anthropic-skills:google-workspace"
     ]
+  },
+  "charts": {
+    "description": "Making ANY chart, graph, plot, dashboard or data visualization, in any medium or library, including picking chart colours: open before writing chart code.",
+    "skills": ["dataviz"]
+  },
+  "claude-extras": {
+    "description": "Claude's own apps and features: phone Home Screen or lock screen widgets (\"make me a widget\"), morning brief, importing memory from another AI, controlling desktop apps or the screen (computer use), the desktop app's built-in browser, scheduled cloud agents and reminders, keyboard shortcuts, Claude Approvals policy files, code review evals. Also forcing complete, unabridged output.",
+    "skills": [
+      "anthropic-skills:android-widget-builder", "anthropic-skills:iphone-widget-builder",
+      "anthropic-skills:morning", "anthropic-skills:import-memory", "anthropic-skills:computer-use",
+      "anthropic-skills:built-in-browser", "schedule", "keybindings-help", "claude-approvals",
+      "eval-builder", "full-output-enforcement"
+    ]
   }
 }
