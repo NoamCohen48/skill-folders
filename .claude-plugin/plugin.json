@@ -2,5 +2,6 @@
   "name": "skill-folders",
   "version": "0.1.0",
   "description": "Groups skills into folders: Claude sees one line per folder and opens it to read the skills inside.",
-  "author": { "name": "noamc" }
+  "author": { "name": "noamc" },
+  "license": "MIT"
 }
