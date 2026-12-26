@@ -79,7 +79,11 @@ export const register: Register = on => {
         ]
     const skills = known
       .filter(s => folderOf(folders, s.name) === folder)
-      .map(s => ({ name: s.name, description: full(s.name) ?? s.description }))
+      .map(s => {
+        // A built-in skill's command has a shorter text than its listing.
+        const whole = full(s.name) ?? ''
+        return { name: s.name, description: whole.length > s.description.length ? whole : s.description }
+      })
 
     const text = renderFolder(folder, skills)
     return { result: text, content: [{ type: 'text', text }] }
