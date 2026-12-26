@@ -1,0 +1,6 @@
+{
+  "name": "skill-folders",
+  "owner": { "name": "noamc" },
+  "description": "Skill folders for Claude Code.",
+  "plugins": [{ "name": "skill-folders", "source": "./" }]
+}

@@ -1,0 +1,39 @@
+{
+  "ui-design": {
+    "description": "Designing, building, styling, redesigning, critiquing or stress-testing any user interface: websites, landing pages, dashboards, app screens, components, design systems, layout, typography, colour, toasts, mobile web polish, layout shift, accessibility review.",
+    "skills": [
+      "design-taste-frontend", "gpt-taste", "high-end-visual-design", "redesign-existing-projects",
+      "impeccable", "emil-design-eng", "apple-design", "industrial-brutalist-ui", "minimalist-ui",
+      "stitch-design-taste", "break-ui", "fix-layout-shift", "mobile-native", "ui-research",
+      "web-design-guidelines", "ask-sonner", "frontend-design:frontend-design",
+      "ui-ux-pro-max:ui-ux-pro-max", "ui-ux-pro-max:ui-styling", "ui-ux-pro-max:design-system",
+      "ui-ux-pro-max:design"
+    ]
+  },
+  "motion": {
+    "description": "Anything that moves: adding, choreographing, fixing, auditing, naming or removing animations and transitions; janky or non-interruptible motion; drag, swipe and sheet gestures; React Native / Expo animation.",
+    "skills": [
+      "animate", "animate-expo", "animation-performance", "animation-vocabulary", "choreograph",
+      "find-animation-opportunities", "gestures", "improve-animations", "interrupt-ui",
+      "remove-animations"
+    ]
+  },
+  "brand-and-images": {
+    "description": "Brand identity, logos, brand voice, banners, marketing slides, and generating design images or mockups (web sections, mobile screens, brand boards), or turning a design image into code.",
+    "skills": [
+      "brandkit", "image-to-code", "imagegen-*", "ui-ux-pro-max:banner-design",
+      "ui-ux-pro-max:brand", "ui-ux-pro-max:slides"
+    ]
+  },
+  "react": {
+    "description": "Writing, reviewing or refactoring React, Next.js, React Native or Expo code: performance, component composition, View Transitions.",
+    "skills": ["vercel-*"]
+  },
+  "documents": {
+    "description": "Reading, creating, editing or converting document files: Word (.docx), PDF, PowerPoint (.pptx), spreadsheets (.xlsx, .csv), Google Docs/Sheets/Slides, and shareable Claude docs such as reports, proposals, letters or resumes.",
+    "skills": [
+      "anthropic-skills:docs", "anthropic-skills:docx", "anthropic-skills:pdf",
+      "anthropic-skills:pptx", "anthropic-skills:xlsx", "anthropic-skills:google-workspace"
+    ]
+  }
+}
